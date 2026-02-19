@@ -257,13 +257,6 @@ For issues, questions, or contributions:
 3. Test with sample datasets
 4. Verify your Python environment
 
-## Changelog
 
-- **June 17, 2025**: Initial release with hybrid recommendation system
-- Core features: Data loading, recommendation engine, search, analytics
-- Streamlit web interface with responsive design
-- Support for CSV uploads and URL-based datasets
-
----
 
 **Note**: This system is designed for educational and demonstration purposes. For production use, consider implementing user authentication, data persistence, and additional security measures.
